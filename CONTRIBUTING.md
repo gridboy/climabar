@@ -33,6 +33,7 @@ Les tests démarrent une fausse clim sur `127.0.0.1`, port UDP 7000. Ils n'envoi
 | `Sources/clim.py` | Dialogue avec la clim |
 | `Sources/Info.plist` | Identité et version de l'appli |
 | `tests/test_clim.py` | Tests sur une fausse clim |
+| `docs/index.html` | Site du projet |
 
 L'appli lance `clim.py` à chaque relevé et à chaque réglage. Le script écrit une ligne de JSON, ou un message d'erreur que le menu affiche tel quel.
 

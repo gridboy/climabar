@@ -4,6 +4,8 @@ Pilotez votre climatisation Gree, Heiwa ou compatible depuis la barre de menus d
 
 *macOS menu bar app to control Gree, Heiwa and compatible air conditioners (Wi-Fi module required) over the local network. The interface is in French.*
 
+[Voir le site](https://gridboy.github.io/clim/)
+
 <img src="docs/menu.svg" width="640" alt="Illustration du menu de Clim : ambiance 26 °C, clim en marche, consigne 24 °C, vitesse Auto, et le sous-menu Mode ouvert sur Froid.">
 
 Le menu affiche la température ambiante. Vous y réglez :
