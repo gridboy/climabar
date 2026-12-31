@@ -92,7 +92,7 @@ func submenu(_ command:String,_ choices:[(String,Int)]) -> NSMenuItem {
     }
     return row
 }
-line("Clim  ·  Réseau local")
+line("ClimaBar  ·  Réseau local")
 menu.addItem(.separator())
 let ambiance = line("")
 let power = action("Marche",#selector(Reader.togglePower))
@@ -108,7 +108,7 @@ func select(_ row:NSMenuItem,_ name:String,_ value:Double?) {
 }
 func show(_ etat:Etat?,failure:String) {
     let room = etat?.ambiance.map { "\($0) \(etat!.unite)" }
-    item.button?.title = " "+(room ?? "Clim")
+    item.button?.title = " "+(room ?? "ClimaBar")
     ambiance.title = "Ambiance     "+(room ?? "—")
     power.state = etat?.marche == true ? .on : .off
     select(mode,"Mode",etat?.mode.map(Double.init))
@@ -121,8 +121,8 @@ func show(_ etat:Etat?,failure:String) {
 show(nil,failure:"Connexion…")
 menu.addItem(action("Actualiser",#selector(Reader.refresh),"r"))
 menu.addItem(action("Adresse IP…",#selector(Reader.askAddress)))
-menu.addItem(withTitle:"Quitter Clim",action:#selector(NSApplication.terminate(_:)),keyEquivalent:"q")
-item.button?.image = NSImage(systemSymbolName:"thermometer.medium",accessibilityDescription:"Clim")
+menu.addItem(withTitle:"Quitter ClimaBar",action:#selector(NSApplication.terminate(_:)),keyEquivalent:"q")
+item.button?.image = NSImage(systemSymbolName:"thermometer.medium",accessibilityDescription:"ClimaBar")
 reader.refresh()
 Timer.scheduledTimer(withTimeInterval:300,repeats:true){ _ in reader.refresh() }
 app.run()

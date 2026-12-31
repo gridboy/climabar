@@ -1,12 +1,12 @@
-# Clim
+# ClimaBar
 
 Pilotez votre climatisation Gree, Heiwa ou compatible depuis la barre de menus de votre Mac, par le réseau local et sans compte.
 
 *macOS menu bar app to control Gree, Heiwa and compatible air conditioners (Wi-Fi module required) over the local network. The interface is in French.*
 
-[Voir le site](https://gridboy.github.io/clim/)
+[Voir le site](https://gridboy.github.io/climabar/)
 
-<img src="docs/menu.svg" width="640" alt="Illustration du menu de Clim : ambiance 26 °C, clim en marche, consigne 24 °C, vitesse Auto, et le sous-menu Mode ouvert sur Froid.">
+<img src="docs/menu.svg" width="640" alt="Illustration du menu de ClimaBar : ambiance 26 °C, clim en marche, consigne 24 °C, vitesse Auto, et le sous-menu Mode ouvert sur Froid.">
 
 Le menu affiche la température ambiante. Vous y réglez :
 
@@ -30,10 +30,10 @@ Avec certains modules récents, vous devez passer par le cloud de Gree. L'appli 
 Il vous faut macOS 13 ou plus récent, les outils Xcode (`xcode-select --install`) et [uv](https://docs.astral.sh/uv/).
 
 ```sh
-git clone https://github.com/gridboy/clim.git
-cd clim
+git clone https://github.com/gridboy/climabar.git
+cd climabar
 make
-open build/Clim.app
+open build/ClimaBar.app
 ```
 
 1. Relevez l'adresse IP de la clim dans l'interface de votre box. Réservez-la, sinon la box peut en attribuer une autre.
@@ -42,7 +42,7 @@ open build/Clim.app
 
 Restez connecté à Internet pour le premier relevé : uv télécharge Python et la bibliothèque `greeclimate`.
 
-Pour garder l'appli, glissez `build/Clim.app` dans votre dossier Applications.
+Pour garder l'appli, glissez `build/ClimaBar.app` dans votre dossier Applications.
 
 ## Dépannage
 
@@ -61,7 +61,7 @@ Lisez l'état depuis le terminal, avec l'adresse de votre clim :
 uv run --script Sources/clim.py 192.168.1.50
 ```
 
-Si cette commande marche et pas l'appli, autorisez Clim dans Réglages Système > Confidentialité et sécurité > Réseau local.
+Si cette commande marche et pas l'appli, autorisez ClimaBar dans Réglages Système > Confidentialité et sécurité > Réseau local.
 
 ## Limites
 

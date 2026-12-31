@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clim : votre climatisation dans la barre de menus du Mac</title>
+<title>ClimaBar : votre climatisation dans la barre de menus du Mac</title>
 <meta name="description" content="Appli libre pour piloter une climatisation Gree, Heiwa ou compatible depuis la barre de menus du Mac, par le réseau local et sans compte.">
-<link rel="canonical" href="https://gridboy.github.io/clim/">
-<meta property="og:title" content="Clim : votre climatisation dans la barre de menus du Mac">
+<link rel="canonical" href="https://gridboy.github.io/climabar/">
+<meta property="og:title" content="ClimaBar : votre climatisation dans la barre de menus du Mac">
 <meta property="og:description" content="Pilotez une climatisation Gree, Heiwa ou compatible, par le réseau local et sans compte.">
-<meta property="og:url" content="https://gridboy.github.io/clim/">
+<meta property="og:url" content="https://gridboy.github.io/climabar/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4a6b'/%3E%3Cpath d='M13 18V8a3 3 0 0 1 6 0v10a5 5 0 1 1-6 0Z' fill='%23fff'/%3E%3C/svg%3E">
 <style>
 :root { --air: #b9e0f0; --encre: #10222e; --lien: #0b4a6b; --barre: #f7f8fa; color-scheme: light }
@@ -69,10 +69,10 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header>
   <nav class="barre" aria-label="Navigation principale">
-    <b>Clim</b>
+    <b>ClimaBar</b>
     <a href="#clims">Clims compatibles</a>
     <a href="#installation">Installation</a>
-    <a href="https://github.com/gridboy/clim">Code source</a>
+    <a href="https://github.com/gridboy/climabar">Code source</a>
     <span class="temperature" aria-hidden="true">26 °C</span>
   </nav>
 </header>
@@ -81,7 +81,7 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
     <div>
       <h1>Réglez la clim sans chercher la télécommande</h1>
       <p>Pilotez votre climatisation Gree, Heiwa ou compatible depuis la barre de menus de votre Mac.</p>
-      <a class="bouton" href="#installation">Installer Clim</a>
+      <a class="bouton" href="#installation">Installer ClimaBar</a>
     </div>
     <form class="menu" aria-label="Démonstration du menu">
       <dl><dt>Ambiance</dt><dd>26 °C</dd><dt>Consigne</dt><dd>24 °C</dd><dt>Vitesse</dt><dd>Auto</dd></dl>
@@ -109,9 +109,9 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
     <h2 id="t-clims">Clims compatibles</h2>
     <div>
       <p><strong>Il lui faut un module Wi-Fi</strong>, intégré ou ajouté en option, connecté au même réseau que votre Mac.</p>
-      <p>Gree fabrique des climatisations que d'autres marques vendent sous leur nom, dont Heiwa. Si la vôtre marche avec l'application mobile Gree+, elle a de bonnes chances de marcher avec Clim. Home Assistant tient une <a href="https://www.home-assistant.io/integrations/gree/">liste de marques compatibles</a> avec le même protocole.</p>
-      <p>Avec certains modules récents, vous devez passer par le cloud de Gree. Clim ne peut pas les joindre.</p>
-      <p>J'ai testé l'appli sur une seule clim. <a href="https://github.com/gridboy/clim/issues">Dites-moi si elle marche sur la vôtre</a>.</p>
+      <p>Gree fabrique des climatisations que d'autres marques vendent sous leur nom, dont Heiwa. Si la vôtre marche avec l'application mobile Gree+, elle a de bonnes chances de marcher avec ClimaBar. Home Assistant tient une <a href="https://www.home-assistant.io/integrations/gree/">liste de marques compatibles</a> avec le même protocole.</p>
+      <p>Avec certains modules récents, vous devez passer par le cloud de Gree. ClimaBar ne peut pas les joindre.</p>
+      <p>J'ai testé l'appli sur une seule clim. <a href="https://github.com/gridboy/climabar/issues">Dites-moi si elle marche sur la vôtre</a>.</p>
     </div>
   </section>
 
@@ -122,15 +122,15 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
       <ol>
         <li>Installez les outils Xcode avec <code>xcode-select --install</code>, puis <a href="https://docs.astral.sh/uv/">uv</a>.</li>
         <li>Dans le Terminal, lancez :
-<pre tabindex="0" role="region" aria-label="Commandes d'installation"><code>git clone https://github.com/gridboy/clim.git
-cd clim
+<pre tabindex="0" role="region" aria-label="Commandes d'installation"><code>git clone https://github.com/gridboy/climabar.git
+cd climabar
 make
-open build/Clim.app</code></pre></li>
+open build/ClimaBar.app</code></pre></li>
         <li>Relevez l'adresse IP de la clim dans l'interface de votre box et réservez-la.</li>
-        <li>Dans le menu de Clim, ouvrez « Adresse IP… » et saisissez-la.</li>
+        <li>Dans le menu de ClimaBar, ouvrez « Adresse IP… » et saisissez-la.</li>
         <li>Autorisez l'accès au réseau local quand macOS vous le demande, puis cliquez sur « Actualiser ».</li>
       </ol>
-      <p>En cas d'erreur, suivez le <a href="https://github.com/gridboy/clim#dépannage">guide de dépannage</a>.</p>
+      <p>En cas d'erreur, suivez le <a href="https://github.com/gridboy/climabar#dépannage">guide de dépannage</a>.</p>
     </div>
   </section>
 
@@ -138,13 +138,13 @@ open build/Clim.app</code></pre></li>
     <h2 id="t-prive">Vie privée</h2>
     <div>
       <p>Vous n'avez aucun compte à créer : l'appli dialogue avec la clim sur votre réseau local. Elle garde son adresse IP dans les préférences de votre Mac et n'enregistre aucun historique. Restez connecté à Internet pour le premier relevé : uv télécharge Python et la bibliothèque <a href="https://github.com/cmroche/greeclimate">greeclimate</a>.</p>
-      <p>Le code est libre, sous licence GPL-3.0. Pour aider, lisez le <a href="https://github.com/gridboy/clim/blob/main/CONTRIBUTING.md">guide de contribution</a>.</p>
+      <p>Le code est libre, sous licence GPL-3.0. Pour aider, lisez le <a href="https://github.com/gridboy/climabar/blob/main/CONTRIBUTING.md">guide de contribution</a>.</p>
     </div>
   </section>
 
   <section lang="en" aria-labelledby="t-en">
     <h2 id="t-en">In English</h2>
-    <div><p>Clim is a free macOS menu bar app that controls Gree, Heiwa and compatible air conditioners over your local network. The unit needs a Wi-Fi module. The interface is in French.</p></div>
+    <div><p>ClimaBar is a free macOS menu bar app that controls Gree, Heiwa and compatible air conditioners over your local network. The unit needs a Wi-Fi module. The interface is in French.</p></div>
   </section>
 </main>
 <footer>Un projet de <a href="https://github.com/gridboy">gridboy</a>, sans lien avec Gree ni Heiwa.</footer>

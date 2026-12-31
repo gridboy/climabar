@@ -18,7 +18,7 @@ Retirez vos adresses IP et MAC avant de publier. Signalez aussi les clims qui ma
 Suivez l'installation du [README](README.md), puis :
 
 ```sh
-make         # construit build/Clim.app
+make         # construit build/ClimaBar.app
 make test    # lance les tests
 make clean   # supprime build/
 ```
