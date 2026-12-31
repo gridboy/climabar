@@ -44,6 +44,39 @@ Restez connecté à Internet pour le premier relevé : uv télécharge Python et
 
 Pour garder l'appli, glissez `build/ClimaBar.app` dans votre dossier Applications.
 
+## Utilisation
+
+Cliquez sur la température dans la barre de menus. ClimaBar relit la clim à l'ouverture du menu : attendez l'heure du relevé en bas, puis choisissez votre réglage.
+
+- **Marche** allume ou éteint la clim. Une coche indique que la clim tourne.
+- **Mode** change le mode sans envoyer d'ordre de marche. Pour allumer la clim, utilisez « Marche ».
+- **Vitesse** coupe les fonctions Silence et Turbo de la clim, qui priment sur la vitesse choisie.
+- **Actualiser** relance un relevé.
+
+Pour ouvrir ClimaBar au démarrage du Mac, ajoutez l'appli dans Réglages Système > Général > Ouverture (« Ouverture et extensions » sur les macOS récents).
+
+## Mise à jour
+
+Quittez ClimaBar, puis lancez dans le dossier du projet :
+
+```sh
+git pull
+make
+open build/ClimaBar.app
+```
+
+Si vous avez glissé l'appli dans Applications, remplacez-la par la nouvelle. macOS peut vous redemander l'accès au réseau local. Le [journal des versions](CHANGELOG.md) liste les changements.
+
+## Désinstallation
+
+Quittez ClimaBar et supprimez l'appli, puis effacez l'adresse IP enregistrée :
+
+```sh
+defaults delete io.github.gridboy.climabar
+```
+
+uv garde Python et `greeclimate` dans son cache. Vos autres projets peuvent s'en servir.
+
 ## Dépannage
 
 | Message | Solution |
@@ -72,6 +105,14 @@ Si cette commande marche et pas l'appli, autorisez ClimaBar dans Réglages Syst�
 ## Vie privée
 
 L'appli dialogue avec la clim sur votre réseau local. Elle garde l'adresse IP dans les préférences de votre Mac et n'enregistre aucun historique.
+
+## Sécurité
+
+Les clims Gree ne demandent ni compte ni mot de passe sur le réseau local. Toute personne connectée à votre Wi-Fi peut piloter la vôtre, avec ou sans ClimaBar.
+
+- Protégez votre Wi-Fi avec un mot de passe solide.
+- Placez vos invités sur un réseau séparé.
+- N'ouvrez pas le port UDP 7000 sur votre box.
 
 ## Contribuer
 
