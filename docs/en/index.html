@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClimaBar: control a Gree or Heiwa AC from your Mac</title>
+<meta name="description" content="Free, open-source macOS menu bar app to control Gree, Heiwa and compatible air conditioners over your local network. No account needed. French interface.">
+<link rel="canonical" href="https://gridboy.github.io/climabar/en/">
+<link rel="alternate" hreflang="fr" href="https://gridboy.github.io/climabar/">
+<link rel="alternate" hreflang="en" href="https://gridboy.github.io/climabar/en/">
+<link rel="alternate" hreflang="x-default" href="https://gridboy.github.io/climabar/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClimaBar">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="ClimaBar: control a Gree or Heiwa AC from your Mac">
+<meta property="og:description" content="Free, open-source macOS menu bar app to control Gree, Heiwa and compatible air conditioners over your local network. No account needed. French interface.">
+<meta property="og:url" content="https://gridboy.github.io/climabar/en/">
+<meta property="og:image" content="https://gridboy.github.io/climabar/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ClimaBar menu with room temperature, target temperature, fan speed and mode">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4a6b'/%3E%3Cpath d='M13 18V8a3 3 0 0 1 6 0v10a5 5 0 1 1-6 0Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://gridboy.github.io/climabar/#app","name":"ClimaBar","description":"Free, open-source macOS menu bar app to control Gree, Heiwa and compatible air conditioners over your local network. No account needed. French interface.","url":"https://gridboy.github.io/climabar/en/","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 13 or later","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://www.gnu.org/licenses/gpl-3.0.html","image":"https://gridboy.github.io/climabar/partage.png","downloadUrl":"https://github.com/gridboy/climabar/releases/latest","sameAs":"https://github.com/gridboy/climabar","author":{"@id":"https://github.com/gridboy#person"}},{"@type":"Person","@id":"https://github.com/gridboy#person","name":"Guillaume Gallon","url":"https://github.com/gridboy","sameAs":["https://github.com/gridboy","https://fr.linkedin.com/in/ggallon"]},{"@type":"FAQPage","@id":"https://gridboy.github.io/climabar/en/#faq","url":"https://gridboy.github.io/climabar/en/","inLanguage":"en","dateModified":"2026-12-31","about":{"@id":"https://gridboy.github.io/climabar/#app"},"mainEntity":[{"@type":"Question","name":"How do I control a Gree air conditioner from a Mac?","acceptedAnswer":{"@type":"Answer","text":"Install ClimaBar, then enter the IP address of your air conditioner in the app menu. You can then set power, mode, target temperature and fan speed from the menu bar. Your Mac and the unit's Wi-Fi module must share the same network."}},{"@type":"Question","name":"Does ClimaBar work with Heiwa air conditioners?","acceptedAnswer":{"@type":"Answer","text":"Yes, if your Heiwa unit has a Wi-Fi module that accepts local control. Heiwa uses the same protocol as Gree. ClimaBar cannot reach a unit whose module only works through the cloud."}},{"@type":"Question","name":"Do I need an account or an Internet connection?","acceptedAnswer":{"@type":"Answer","text":"You have no account to create. You need Internet to install the app and for the first reading. After that, ClimaBar talks to the unit over your local network."}},{"@type":"Question","name":"Where do I find the IP address of my air conditioner?","acceptedAnswer":{"@type":"Answer","text":"Open your router's admin page and look for the unit in the list of connected devices. Reserve that address, or the router may assign another one."}},{"@type":"Question","name":"Is ClimaBar free?","acceptedAnswer":{"@type":"Answer","text":"Yes. ClimaBar is free and open-source software under the GPL-3.0 licence. You can read, change and redistribute its code."}},{"@type":"Question","name":"Is the interface available in English?","acceptedAnswer":{"@type":"Answer","text":"No. The menu is in French. The table above gives the French names of the modes. If you want to translate the app, open an issue on GitHub."}}]}]}</script>
+</head>
+<body>
+<a class="evitement" href="#content">Skip to content</a>
+<header>
+  <nav class="barre" aria-label="Main navigation">
+    <b>ClimaBar</b>
+    <a href="#compatibility">Compatibility</a>
+    <a href="#installation">Installation</a>
+    <a href="#questions">Questions</a>
+    <a href="https://github.com/gridboy/climabar">Source code</a>
+    <a href="../" lang="fr" hreflang="fr">Français</a>
+  </nav>
+</header>
+<main id="content">
+  <div class="accueil"><div class="presentation">
+    <div>
+      <h1>Control your air conditioner from the Mac menu bar</h1>
+      <p>ClimaBar is a free, open-source macOS app for Gree, Heiwa and compatible air conditioners. It talks to the unit over your local network. Its menu is in French.</p>
+      <div class="actions"><a class="bouton" href="#installation">Install ClimaBar</a> <a href="https://github.com/gridboy/climabar/releases/latest">Latest release</a></div>
+    </div>
+    <img src="../menu.svg" width="640" height="370" alt="ClimaBar menu, in French: room 26 °C, unit on, target 24 °C, fan speed Auto, and the Mode submenu open on Froid (cool).">
+  </div></div>
+
+  <section aria-labelledby="t-specs">
+    <h2 id="t-specs">Features</h2>
+    <div>
+      <table aria-labelledby="t-specs">
+        <tr><th scope="row">Power</th><td>On and off (<span lang="fr">Marche</span>)</td></tr>
+        <tr><th scope="row">Modes</th><td>Auto, cool (<span lang="fr">Froid</span>), dry (<span lang="fr">Déshumidification</span>), fan (<span lang="fr">Ventilation</span>), heat (<span lang="fr">Chauffage</span>)</td></tr>
+        <tr><th scope="row">Target temperature</th><td>16 to 30 °C, in steps of 1 °C (<span lang="fr">Consigne</span>)</td></tr>
+        <tr><th scope="row">Fan</th><td>Automatic, or 5 speeds (<span lang="fr">Vitesse</span>)</td></tr>
+        <tr><th scope="row">Readings</th><td>When you open the menu, after a change and every five minutes</td></tr>
+        <tr><th scope="row">System</th><td>macOS 13 or later</td></tr>
+        <tr><th scope="row">Licence</th><td>GPL-3.0</td></tr>
+      </table>
+      <p>After a change, the app reads the unit again and tells you if it refused the setting.</p>
+    </div>
+  </section>
+
+  <section id="compatibility" aria-labelledby="t-compat">
+    <h2 id="t-compat">Compatibility</h2>
+    <div>
+      <p><strong>Your air conditioner needs a Wi-Fi module</strong>, built in or added as an option, on the same network as your Mac.</p>
+      <p>Gree makes air conditioners that other brands sell under their own name, Heiwa among them. If yours works with the Gree+ mobile app, it is likely to work with ClimaBar. Home Assistant keeps a <a href="https://www.home-assistant.io/integrations/gree/">list of compatible brands</a> that share the protocol.</p>
+      <p>Some recent modules only work through Gree's cloud. ClimaBar cannot reach them. The app does not support units set to °F.</p>
+      <p>I have tested the app on one air conditioner. <a href="https://github.com/gridboy/climabar/issues">Tell me if it works on yours</a>.</p>
+    </div>
+  </section>
+
+  <section id="installation" aria-labelledby="t-install">
+    <h2 id="t-install">Installation</h2>
+    <div>
+      <p>You need macOS 13 or later. You build the app yourself with free tools.</p>
+      <ol>
+        <li>Install the Xcode tools with <code>xcode-select --install</code>, then <a href="https://docs.astral.sh/uv/">uv</a>.</li>
+        <li>In Terminal, run:
+<pre tabindex="0" role="region" aria-label="Installation commands"><code>git clone https://github.com/gridboy/climabar.git
+cd climabar
+make
+open build/ClimaBar.app</code></pre></li>
+        <li>Find the IP address of the unit on your router's admin page, and reserve it.</li>
+        <li>In the ClimaBar menu, open “<span lang="fr">Adresse IP…</span>” and enter it.</li>
+        <li>Allow local network access when macOS asks, then click “<span lang="fr">Actualiser</span>” (refresh).</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-privacy">
+    <h2 id="t-privacy">Privacy</h2>
+    <div>
+      <p>The app stores the unit's IP address in your Mac's preferences and keeps no history. On the first reading, uv downloads Python and the <a href="https://github.com/cmroche/greeclimate">greeclimate</a> library.</p>
+    </div>
+  </section>
+
+  <section id="questions" aria-labelledby="t-faq">
+    <h2 id="t-faq">Frequently asked questions</h2>
+    <div>
+      <h3>How do I control a Gree air conditioner from a Mac?</h3>
+      <p>Install ClimaBar, then enter the IP address of your air conditioner in the app menu. You can then set power, mode, target temperature and fan speed from the menu bar. Your Mac and the unit's Wi-Fi module must share the same network.</p>
+      <h3>Does ClimaBar work with Heiwa air conditioners?</h3>
+      <p>Yes, if your Heiwa unit has a Wi-Fi module that accepts local control. Heiwa uses the same protocol as Gree. ClimaBar cannot reach a unit whose module only works through the cloud.</p>
+      <h3>Do I need an account or an Internet connection?</h3>
+      <p>You have no account to create. You need Internet to install the app and for the first reading. After that, ClimaBar talks to the unit over your local network.</p>
+      <h3>Where do I find the IP address of my air conditioner?</h3>
+      <p>Open your router's admin page and look for the unit in the list of connected devices. Reserve that address, or the router may assign another one.</p>
+      <h3>Is ClimaBar free?</h3>
+      <p>Yes. ClimaBar is free and open-source software under the GPL-3.0 licence. You can read, change and redistribute its code.</p>
+      <h3>Is the interface available in English?</h3>
+      <p>No. The menu is in French. The table above gives the French names of the modes. If you want to translate the app, open an issue on GitHub.</p>
+    </div>
+  </section>
+</main>
+<footer>A project by <a href="https://github.com/gridboy">gridboy</a>, not affiliated with Gree or Heiwa. Page updated on <time datetime="2026-12-31">December 31, 2026</time>.</footer>
+</body>
+</html>

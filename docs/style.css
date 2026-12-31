@@ -1,0 +1,46 @@
+:root { --encre: #1a2530; --gris: #4d5a66; --trait: #d3d9df; --lien: #0b4a6b; --fond: #f3f5f7; color-scheme: light }
+* { box-sizing: border-box }
+body { margin: 0; background: #fff; color: var(--encre); font: 1.0625rem/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif }
+a { color: var(--lien) }
+:focus-visible { outline: 3px solid var(--lien); outline-offset: 3px }
+.evitement { position: absolute; left: -99rem }
+.evitement:focus { left: 1rem; top: .5rem; background: #fff; padding: .25rem .5rem }
+.barre, .presentation, section, footer { max-width: 66rem; margin: auto; padding-inline: 1.5rem }
+header { border-bottom: 1px solid var(--trait) }
+.barre { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; min-height: 4rem }
+.barre b { font-size: 1.2rem; margin-right: auto }
+.barre a { color: var(--encre); text-decoration: none; padding-block: .5rem }
+.barre a:hover { text-decoration: underline }
+.accueil { background: var(--fond); border-bottom: 1px solid var(--trait) }
+.presentation { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; padding-block: 4rem }
+.presentation img { width: 100%; height: auto; display: block; border-radius: .5rem }
+h1, h2 { line-height: 1.2; letter-spacing: -.015em; margin: 0; text-wrap: balance }
+h1 { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 1.25rem }
+h2 { font-size: 1.5rem }
+h3 { font-size: 1.125rem; line-height: 1.35; margin: 2rem 0 .4rem }
+h3 + p { margin-top: 0 }
+p, li { max-width: 68ch }
+.presentation p { font-size: 1.1875rem; margin: 0 0 1.75rem }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center }
+.bouton { background: var(--lien); color: #fff; font-weight: 600; text-decoration: none; padding: .7rem 1.3rem; border-radius: .3rem }
+.bouton:hover { background: #07324a }
+section { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem 3.5rem; padding-block: 3rem }
+section + section::before { content: ""; grid-column: 1 / -1; border-top: 1px solid var(--trait); margin-top: -3rem; margin-bottom: 2rem }
+section > div { min-width: 0 }
+section > div > :first-child { margin-top: 0 }
+section > div > :last-child { margin-bottom: 0 }
+table { border-collapse: collapse; width: 100% }
+th, td { text-align: left; vertical-align: top; padding: .65rem 1rem .65rem 0; border-bottom: 1px solid var(--trait) }
+th { width: 13rem; font-weight: 600 }
+ol { padding-left: 1.3rem }
+li { margin-bottom: .6rem }
+pre { background: var(--fond); border: 1px solid var(--trait); padding: 1rem 1.2rem; border-radius: .3rem; overflow-x: auto }
+code { font-size: .95rem }
+footer { color: var(--gris); padding-block: 2rem 3rem; font-size: 1rem; border-top: 1px solid var(--trait) }
+@media (max-width: 50rem) {
+  .presentation, section { grid-template-columns: 1fr }
+  .presentation { gap: 2rem; padding-block: 2.5rem }
+  .barre { padding-block: .75rem }
+  .barre b { width: 100% }
+  th { width: 8.5rem }
+}
