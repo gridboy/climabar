@@ -11,57 +11,49 @@
 <meta property="og:url" content="https://gridboy.github.io/climabar/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b4a6b'/%3E%3Cpath d='M13 18V8a3 3 0 0 1 6 0v10a5 5 0 1 1-6 0Z' fill='%23fff'/%3E%3C/svg%3E">
 <style>
-:root { --air: #b9e0f0; --encre: #10222e; --lien: #0b4a6b; --barre: #f7f8fa; color-scheme: light }
-:root:has(#auto:checked) { --air: #e2d8f0 }
-:root:has(#sec:checked) { --air: #c3e3d0 }
-:root:has(#vent:checked) { --air: #d9dfe5 }
-:root:has(#chaud:checked) { --air: #ffcba6 }
+:root { --encre: #1a2530; --gris: #4d5a66; --trait: #d3d9df; --lien: #0b4a6b; --fond: #f3f5f7; color-scheme: light }
 * { box-sizing: border-box }
-body { margin: 0; background: var(--air); color: var(--encre); font: 1.125rem/1.6 system-ui, sans-serif; transition: background-color .4s }
-@media (prefers-reduced-motion: reduce) { body { transition: none } }
+body { margin: 0; background: #fff; color: var(--encre); font: 1.0625rem/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif }
 a { color: var(--lien) }
-:focus-visible { outline: 3px solid var(--lien); outline-offset: 3px; border-radius: 4px }
+:focus-visible { outline: 3px solid var(--lien); outline-offset: 3px }
 .evitement { position: absolute; left: -99rem }
-.evitement:focus { left: 1rem; top: .5rem; background: #fff; padding: .25rem .5rem; z-index: 1 }
-header { background: var(--barre) }
-.barre, main, footer { max-width: 68rem; margin: auto; padding-inline: 1.5rem }
-.barre { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5rem; min-height: 2.75rem; font-size: 1rem }
-.barre a { color: inherit; text-decoration: none; padding-block: .5rem }
+.evitement:focus { left: 1rem; top: .5rem; background: #fff; padding: .25rem .5rem }
+.barre, .presentation, section, footer { max-width: 66rem; margin: auto; padding-inline: 1.5rem }
+header { border-bottom: 1px solid var(--trait) }
+.barre { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; min-height: 4rem }
+.barre b { font-size: 1.2rem; margin-right: auto }
+.barre a { color: var(--encre); text-decoration: none; padding-block: .5rem }
 .barre a:hover { text-decoration: underline }
-.barre b { font-weight: 700 }
-.temperature { margin-left: auto; font-weight: 600; background: #dfe3e8; padding: .15rem .7rem; border-radius: .35rem }
-.accueil { display: grid; grid-template-columns: 1fr 20rem; gap: 3rem; align-items: start }
-.accueil > div { padding-block: clamp(2.5rem, 9vw, 7rem) 3rem }
-h1, h2 { font-family: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", system-ui, sans-serif; text-wrap: balance; letter-spacing: -.02em }
-h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.02; margin: 0 0 1.5rem }
-h2 { font-size: 2rem; line-height: 1.15; margin: 0 }
-p, li { max-width: 62ch }
-.accueil p { font-size: 1.3rem; line-height: 1.45; max-width: 34ch }
-.bouton { display: inline-block; background: var(--lien); color: #fff; font-weight: 600; text-decoration: none; padding: .7rem 1.4rem; border-radius: 2rem; font-size: 1.125rem }
+.accueil { background: var(--fond); border-bottom: 1px solid var(--trait) }
+.presentation { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; padding-block: 4rem }
+.presentation img { width: 100%; height: auto; display: block; border-radius: .5rem }
+h1, h2 { line-height: 1.2; letter-spacing: -.015em; margin: 0; text-wrap: balance }
+h1 { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 1.25rem }
+h2 { font-size: 1.5rem }
+p, li { max-width: 68ch }
+.presentation p { font-size: 1.1875rem; margin: 0 0 1.75rem }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center }
+.bouton { background: var(--lien); color: #fff; font-weight: 600; text-decoration: none; padding: .7rem 1.3rem; border-radius: .3rem }
 .bouton:hover { background: #07324a }
-.menu { background: var(--barre); border-radius: 0 0 .8rem .8rem; padding: .75rem 1.1rem 1rem; font-size: 1rem; box-shadow: 0 1.2rem 2.5rem #10222e33 }
-.menu fieldset { border: solid #c6ccd3; border-width: 1px 0; margin: .5rem 0; padding: .5rem 0 }
-.menu legend { font-weight: 600; padding: 0 .5rem 0 0 }
-.menu label { display: flex; align-items: center; gap: .6rem; padding: .25rem .4rem; border-radius: .35rem; cursor: pointer }
-.menu label:has(:checked) { background: var(--lien); color: #fff }
-.menu label:has(:focus-visible) { outline: 3px solid var(--encre); outline-offset: 2px }
-.menu input { accent-color: #fff; margin: 0 }
-.menu dl { display: grid; grid-template-columns: 1fr auto; gap: .3rem; margin: 0 }
-.menu dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums }
-.menu .note { font-size: .95rem; line-height: 1.4; margin: .8rem 0 0 }
-section { display: grid; grid-template-columns: 18rem 1fr; gap: 1rem 3rem; padding-block: 3rem; border-top: 2px solid var(--encre) }
-section > div > :first-child { margin-top: 0 }
+section { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem 3.5rem; padding-block: 3rem }
+section + section::before { content: ""; grid-column: 1 / -1; border-top: 1px solid var(--trait); margin-top: -3rem; margin-bottom: 2rem }
 section > div { min-width: 0 }
+section > div > :first-child { margin-top: 0 }
+section > div > :last-child { margin-bottom: 0 }
+table { border-collapse: collapse; width: 100% }
+th, td { text-align: left; vertical-align: top; padding: .65rem 1rem .65rem 0; border-bottom: 1px solid var(--trait) }
+th { width: 13rem; font-weight: 600 }
 ol { padding-left: 1.3rem }
 li { margin-bottom: .6rem }
-pre { background: var(--encre); color: #fff; padding: 1rem 1.2rem; border-radius: .5rem; overflow-x: auto; font-size: 1rem }
-footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size: 1rem }
-@media (max-width: 52rem) {
-  .accueil, section { grid-template-columns: 1fr }
-  .temperature { display: none }
-  .accueil { gap: 0 }
-  .accueil > div { padding-block: 2.5rem 2rem }
-  .menu { border-radius: .8rem; margin-bottom: 3rem }
+pre { background: var(--fond); border: 1px solid var(--trait); padding: 1rem 1.2rem; border-radius: .3rem; overflow-x: auto }
+code { font-size: .95rem }
+footer { color: var(--gris); padding-block: 2rem 3rem; font-size: 1rem; border-top: 1px solid var(--trait) }
+@media (max-width: 50rem) {
+  .presentation, section { grid-template-columns: 1fr }
+  .presentation { gap: 2rem; padding-block: 2.5rem }
+  .barre { padding-block: .75rem }
+  .barre b { width: 100% }
+  th { width: 8.5rem }
 }
 </style>
 </head>
@@ -70,45 +62,41 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
 <header>
   <nav class="barre" aria-label="Navigation principale">
     <b>ClimaBar</b>
-    <a href="#clims">Clims compatibles</a>
+    <a href="#clims">Compatibilité</a>
     <a href="#installation">Installation</a>
     <a href="https://github.com/gridboy/climabar">Code source</a>
-    <span class="temperature" aria-hidden="true">26 °C</span>
   </nav>
 </header>
 <main id="contenu">
-  <div class="accueil">
+  <div class="accueil"><div class="presentation">
     <div>
-      <h1>Réglez la clim sans chercher la télécommande</h1>
-      <p>Pilotez votre climatisation Gree, Heiwa ou compatible depuis la barre de menus de votre Mac.</p>
-      <a class="bouton" href="#installation">Installer ClimaBar</a>
+      <h1>Pilotez votre climatisation depuis la barre de menus du Mac</h1>
+      <p>ClimaBar est une application libre pour les climatisations Gree, Heiwa et compatibles. Elle dialogue avec la clim sur votre réseau local.</p>
+      <div class="actions"><a class="bouton" href="#installation">Installer ClimaBar</a> <a href="https://github.com/gridboy/climabar/releases/latest">Dernière version</a></div>
     </div>
-    <form class="menu" aria-label="Démonstration du menu">
-      <dl><dt>Ambiance</dt><dd>26 °C</dd><dt>Consigne</dt><dd>24 °C</dd><dt>Vitesse</dt><dd>Auto</dd></dl>
-      <fieldset>
-        <legend>Mode</legend>
-        <label><input type="radio" name="mode" id="auto">Auto</label>
-        <label><input type="radio" name="mode" id="froid" checked>Froid</label>
-        <label><input type="radio" name="mode" id="sec">Déshumidification</label>
-        <label><input type="radio" name="mode" id="vent">Ventilation</label>
-        <label><input type="radio" name="mode" id="chaud">Chauffage</label>
-      </fieldset>
-      <p class="note">Démonstration : changez de mode, la couleur de la page suit.</p>
-    </form>
-  </div>
+    <img src="menu.svg" width="640" height="370" alt="Menu de ClimaBar : ambiance 26 °C, clim en marche, consigne 24 °C, vitesse Auto, et le sous-menu Mode ouvert sur Froid.">
+  </div></div>
 
-  <section aria-labelledby="t-reglages">
-    <h2 id="t-reglages">Ce que vous réglez</h2>
+  <section aria-labelledby="t-fiche">
+    <h2 id="t-fiche">Caractéristiques</h2>
     <div>
-      <p>Allumez ou éteignez la clim, choisissez le mode, la consigne de 16 à 30 °C et la vitesse de ventilation, automatique ou de 1 à 5.</p>
-      <p>Après un réglage, l'appli relit l'état de la clim et vous prévient si elle l'a refusé. Vous lisez la température ambiante dans la barre de menus.</p>
+      <table aria-labelledby="t-fiche">
+        <tr><th scope="row">Marche et arrêt</th><td>Depuis le menu</td></tr>
+        <tr><th scope="row">Modes</th><td>Auto, Froid, Déshumidification, Ventilation, Chauffage</td></tr>
+        <tr><th scope="row">Consigne</th><td>De 16 à 30 °C, par pas de 1 °C</td></tr>
+        <tr><th scope="row">Ventilation</th><td>Automatique, ou 5 vitesses</td></tr>
+        <tr><th scope="row">Relevés</th><td>À l'ouverture du menu, après un réglage et toutes les cinq minutes</td></tr>
+        <tr><th scope="row">Système</th><td>macOS 13 ou plus récent</td></tr>
+        <tr><th scope="row">Licence</th><td>GPL-3.0</td></tr>
+      </table>
+      <p>Après un réglage, l'appli relit l'état de la clim et vous prévient si elle l'a refusé.</p>
     </div>
   </section>
 
   <section id="clims" aria-labelledby="t-clims">
-    <h2 id="t-clims">Clims compatibles</h2>
+    <h2 id="t-clims">Compatibilité</h2>
     <div>
-      <p><strong>Il lui faut un module Wi-Fi</strong>, intégré ou ajouté en option, connecté au même réseau que votre Mac.</p>
+      <p><strong>Votre clim doit avoir un module Wi-Fi</strong>, intégré ou ajouté en option, connecté au même réseau que votre Mac.</p>
       <p>Gree fabrique des climatisations que d'autres marques vendent sous leur nom, dont Heiwa. Si la vôtre marche avec l'application mobile Gree+, elle a de bonnes chances de marcher avec ClimaBar. Home Assistant tient une <a href="https://www.home-assistant.io/integrations/gree/">liste de marques compatibles</a> avec le même protocole.</p>
       <p>Avec certains modules récents, vous devez passer par le cloud de Gree. ClimaBar ne peut pas les joindre.</p>
       <p>J'ai testé l'appli sur une seule clim. <a href="https://github.com/gridboy/climabar/issues">Dites-moi si elle marche sur la vôtre</a>.</p>

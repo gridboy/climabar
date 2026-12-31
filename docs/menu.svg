@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" role="img" aria-label="Menu de l’appli ClimaBar" font-family="-apple-system, system-ui, sans-serif" font-size="14"><rect width="640" height="370" rx="16" fill="#3f7fa6"/><path d="M0 34V16A16 16 0 0 1 16 0H624A16 16 0 0 1 640 16V34Z" fill="#f6f6f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" role="img" aria-label="Menu de l’appli ClimaBar" font-family="-apple-system, system-ui, sans-serif" font-size="14"><rect width="640" height="370" rx="16" fill="#c9d3dc"/><path d="M0 34V16A16 16 0 0 1 16 0H624A16 16 0 0 1 640 16V34Z" fill="#f6f6f8"/>
 <g stroke="#1d1d1f" stroke-width="1.6" fill="none"><path d="M55 19V10a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0Z"/><path d="M58 14v8"/></g>
 <text x="72" y="22" fill="#1d1d1f" text-anchor="start" font-weight="500">26 °C</text>
 <rect x="40" y="42" width="280" height="308" rx="10" fill="#f6f6f8" stroke="#c4c4ca"/>
@@ -6,7 +6,7 @@
 <path d="M54 80H306" stroke="#d2d2d7"/>
 <text x="56" y="104" fill="#6e6e73" text-anchor="start" font-weight="400">Ambiance     26 °C</text>
 <text x="56" y="130" fill="#1d1d1f" text-anchor="start" font-weight="400">✓  Marche</text>
-<rect x="46" y="140" width="268" height="25" rx="6" fill="#0a64d8"/>
+<rect x="46" y="140" width="268" height="25" rx="6" fill="#0b4a6b"/>
 <text x="56" y="157" fill="#fff" text-anchor="start" font-weight="400">Mode     Froid</text>
 <text x="302" y="157" fill="#fff" text-anchor="end" font-weight="400">›</text>
 <text x="56" y="183" fill="#1d1d1f" text-anchor="start" font-weight="400">Consigne     24 °C</text>
