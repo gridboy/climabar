@@ -23,7 +23,7 @@ Après un réglage, l'appli relit l'état de la clim et vous prévient si elle l
 
 Gree fabrique des climatisations que d'autres marques vendent sous leur nom, dont Heiwa. Si la vôtre marche avec l'application mobile Gree+, elle a de bonnes chances de marcher ici. Home Assistant tient une [liste de marques compatibles](https://www.home-assistant.io/integrations/gree/) avec le même protocole.
 
-Certains modules récents passent par le cloud de Gree et refusent le pilotage local. L'appli ne peut pas les joindre.
+Avec certains modules récents, vous devez passer par le cloud de Gree. L'appli ne peut pas les joindre.
 
 ## Installation
 
@@ -40,7 +40,7 @@ open build/Clim.app
 2. Dans le menu de l'appli, ouvrez « Adresse IP… » et saisissez-la.
 3. Autorisez l'accès au réseau local quand macOS vous le demande, puis cliquez sur « Actualiser ».
 
-uv télécharge Python et la bibliothèque `greeclimate` au premier relevé. Il vous faut Internet à ce moment-là.
+Restez connecté à Internet pour le premier relevé : uv télécharge Python et la bibliothèque `greeclimate`.
 
 Pour garder l'appli, glissez `build/Clim.app` dans votre dossier Applications.
 
@@ -63,7 +63,7 @@ Si cette commande marche et pas l'appli, autorisez Clim dans Réglages Système 
 
 ## Limites
 
-- J'ai testé l'appli sur une seule clim (module Wi-Fi V3.4.M). Votre retour sur un autre modèle m'aide à compléter la liste.
+- J'ai testé l'appli sur une seule clim (module Wi-Fi V3.4.M). Dites-moi si elle marche sur la vôtre.
 - Le menu de consigne suppose une clim réglée en °C.
 - L'appli pilote une seule clim.
 

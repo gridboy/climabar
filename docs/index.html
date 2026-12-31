@@ -80,7 +80,7 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
   <div class="accueil">
     <div>
       <h1>Réglez la clim sans chercher la télécommande</h1>
-      <p>Clim se loge dans la barre de menus de votre Mac et pilote votre climatisation Gree, Heiwa ou compatible.</p>
+      <p>Pilotez votre climatisation Gree, Heiwa ou compatible depuis la barre de menus de votre Mac.</p>
       <a class="bouton" href="#installation">Installer Clim</a>
     </div>
     <form class="menu" aria-label="Démonstration du menu">
@@ -101,7 +101,7 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
     <h2 id="t-reglages">Ce que vous réglez</h2>
     <div>
       <p>Allumez ou éteignez la clim, choisissez le mode, la consigne de 16 à 30 °C et la vitesse de ventilation, automatique ou de 1 à 5.</p>
-      <p>Après un réglage, l'appli relit l'état de la clim et vous prévient si elle l'a refusé. La température ambiante reste affichée dans la barre de menus.</p>
+      <p>Après un réglage, l'appli relit l'état de la clim et vous prévient si elle l'a refusé. Vous lisez la température ambiante dans la barre de menus.</p>
     </div>
   </section>
 
@@ -110,7 +110,7 @@ footer { padding-block: 2rem 3rem; border-top: 2px solid var(--encre); font-size
     <div>
       <p><strong>Il lui faut un module Wi-Fi</strong>, intégré ou ajouté en option, connecté au même réseau que votre Mac.</p>
       <p>Gree fabrique des climatisations que d'autres marques vendent sous leur nom, dont Heiwa. Si la vôtre marche avec l'application mobile Gree+, elle a de bonnes chances de marcher avec Clim. Home Assistant tient une <a href="https://www.home-assistant.io/integrations/gree/">liste de marques compatibles</a> avec le même protocole.</p>
-      <p>Certains modules récents passent par le cloud de Gree et refusent le pilotage local. Clim ne peut pas les joindre.</p>
+      <p>Avec certains modules récents, vous devez passer par le cloud de Gree. Clim ne peut pas les joindre.</p>
       <p>J'ai testé l'appli sur une seule clim. <a href="https://github.com/gridboy/clim/issues">Dites-moi si elle marche sur la vôtre</a>.</p>
     </div>
   </section>
@@ -130,14 +130,14 @@ open build/Clim.app</code></pre></li>
         <li>Dans le menu de Clim, ouvrez « Adresse IP… » et saisissez-la.</li>
         <li>Autorisez l'accès au réseau local quand macOS vous le demande, puis cliquez sur « Actualiser ».</li>
       </ol>
-      <p>Un message d'erreur ? Le <a href="https://github.com/gridboy/clim#dépannage">guide de dépannage</a> vous aide.</p>
+      <p>En cas d'erreur, suivez le <a href="https://github.com/gridboy/clim#dépannage">guide de dépannage</a>.</p>
     </div>
   </section>
 
   <section aria-labelledby="t-prive">
-    <h2 id="t-prive">Ni compte, ni historique</h2>
+    <h2 id="t-prive">Vie privée</h2>
     <div>
-      <p>L'appli parle à la clim sur votre réseau local. Elle garde son adresse IP dans les préférences de votre Mac et n'enregistre aucun historique. Internet sert une fois, pour télécharger Python et la bibliothèque <a href="https://github.com/cmroche/greeclimate">greeclimate</a>.</p>
+      <p>Vous n'avez aucun compte à créer : l'appli dialogue avec la clim sur votre réseau local. Elle garde son adresse IP dans les préférences de votre Mac et n'enregistre aucun historique. Restez connecté à Internet pour le premier relevé : uv télécharge Python et la bibliothèque <a href="https://github.com/cmroche/greeclimate">greeclimate</a>.</p>
       <p>Le code est libre, sous licence GPL-3.0. Pour aider, lisez le <a href="https://github.com/gridboy/clim/blob/main/CONTRIBUTING.md">guide de contribution</a>.</p>
     </div>
   </section>

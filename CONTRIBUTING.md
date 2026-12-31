@@ -1,6 +1,6 @@
 # Contribuer
 
-Merci de votre aide. Vous pouvez écrire en français ou en anglais.
+Écrivez en français ou en anglais.
 
 ## Signaler un bug ou une clim testée
 
@@ -11,7 +11,7 @@ Ouvrez une issue avec :
 - le message affiché en bas du menu
 - le résultat de `uv run --script Sources/clim.py <IP de la clim>`
 
-Retirez vos adresses IP et MAC avant de publier. Un retour sur une clim qui marche m'intéresse aussi : je n'en ai testé qu'une.
+Retirez vos adresses IP et MAC avant de publier. Signalez aussi les clims qui marchent : je n'en ai testé qu'une.
 
 ## Préparer votre poste
 
