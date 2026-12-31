@@ -114,6 +114,8 @@ Les clims Gree ne demandent ni compte ni mot de passe sur le réseau local. Tout
 - Placez vos invités sur un réseau séparé.
 - N'ouvrez pas le port UDP 7000 sur votre box.
 
+Vous avez trouvé une faille dans ClimaBar ? Lisez [SECURITY.md](SECURITY.md).
+
 ## Contribuer
 
 Vous avez une autre clim, un bug ou une idée ? Lisez [CONTRIBUTING.md](CONTRIBUTING.md).

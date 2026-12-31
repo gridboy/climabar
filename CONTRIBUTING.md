@@ -31,6 +31,7 @@ Les tests démarrent une fausse clim sur `127.0.0.1`, port UDP 7000. Ils n'envoi
 |---|---|
 | `Sources/main.swift` | Menu, saisie de l'adresse IP, lancement du script |
 | `Sources/clim.py` | Dialogue avec la clim |
+| `Sources/clim.py.lock` | Versions exactes et empreintes des dépendances |
 | `Sources/Info.plist` | Identité et version de l'appli |
 | `tests/test_clim.py` | Tests sur une fausse clim |
 | `docs/` | Site du projet, en français et en anglais (`docs/en/`) |
@@ -77,6 +78,8 @@ L'appli lance `clim.py` avec uv, d'abord hors ligne. Si uv échoue, par exemple 
 3. Si vous touchez à `clim.py`, ajoutez un cas dans `tests/test_clim.py`.
 4. Lancez `make` et `make test`.
 5. Dans la pull request, expliquez le changement et indiquez la clim sur laquelle vous l'avez essayé.
+
+Si vous changez une dépendance dans `clim.py`, lancez `uv lock --script Sources/clim.py` et ajoutez le fichier `.lock` au commit.
 
 Gardez le code court et n'ajoutez pas de dépendance sans en parler dans l'issue. Écrivez les textes de l'interface en français.
 

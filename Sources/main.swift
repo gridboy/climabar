@@ -62,7 +62,7 @@ func execute(_ script:[String]) -> String {
     for options in [["--offline"],[]] {
         let p = Process(), pipe = Pipe()
         p.executableURL = URL(fileURLWithPath:uv)
-        p.arguments = ["run"]+options+["--script"]+script
+        p.arguments = ["run","--frozen"]+options+["--script"]+script
         p.currentDirectoryURL = FileManager.default.homeDirectoryForCurrentUser
         p.standardOutput = pipe
         p.standardError = pipe

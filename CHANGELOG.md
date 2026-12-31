@@ -1,5 +1,10 @@
 # Journal des versions
 
+## 1.1.1 (31 décembre 2026)
+
+- uv installe les versions exactes de `greeclimate`, `pycryptodome` et `ifaddr`, et vérifie leur empreinte.
+- Vous pouvez signaler une faille en privé : voir `SECURITY.md`.
+
 ## 1.1.0 (31 décembre 2026)
 
 - Clim s'appelle maintenant ClimaBar. Saisissez de nouveau l'adresse IP et autorisez l'accès au réseau local.
