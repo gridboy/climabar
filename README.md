@@ -25,9 +25,11 @@ Certains modules récents passent par le cloud de Gree et refusent le pilotage l
 
 ## Installation
 
-Il vous faut macOS 13 ou plus récent, les outils Xcode (`xcode-select --install`) et [uv](https://docs.astral.sh/uv/). Dans le dossier du projet :
+Il vous faut macOS 13 ou plus récent, les outils Xcode (`xcode-select --install`) et [uv](https://docs.astral.sh/uv/).
 
 ```sh
+git clone https://github.com/gridboy/clim.git
+cd clim
 make
 open build/Clim.app
 ```
