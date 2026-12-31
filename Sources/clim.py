@@ -4,7 +4,7 @@
 # ///
 """Lit l'état de la clim, après un réglage éventuel : clim.py IP [power|mode|temp|fan valeur]"""
 import asyncio, json, logging, sys
-from ipaddress import IPv4Address
+from ipaddress import AddressValueError, IPv4Address
 from greeclimate.air_conditioner import AirConditionerDevice
 from greeclimate.cipher import CipherV1, CipherV2
 from greeclimate.discovery import Discovery
@@ -57,9 +57,10 @@ async def executer(ip, voulu):
     try:
         await connecter(d)
         await lire()
+        fahrenheit = "target_temperature" in voulu and d.temperature_units == 1
         # L'UDP peut perdre une commande : relire l'état réel, et renvoyer s'il n'a pas changé.
         for _ in range(3):
-            if applique(): break
+            if fahrenheit or applique(): break
             for k, v in voulu.items(): setattr(d, k, v)
             await d.push_state_update()
             await asyncio.sleep(.3)
@@ -68,7 +69,7 @@ async def executer(ip, voulu):
             "ambiance": d.current_temperature, "consigne": d.target_temperature,
             "unite": "°F" if d.temperature_units == 1 else "°C",
             "marche": d.power, "mode": d.mode, "ventilation": d.fan_speed,
-            "erreur": None if applique() else "Réglage non pris en compte par la clim",
+            "erreur": "Clim réglée en °F : consigne non gérée" if fahrenheit else None if applique() else "Réglage non pris en compte par la clim",
         }
     finally: d.close()
 
@@ -82,5 +83,6 @@ def main(ip, *args):
 
 if __name__ == "__main__":
     try: print(json.dumps(main(*sys.argv[1:]), ensure_ascii=False))
+    except AddressValueError: print("Adresse IP invalide : corrigez-la dans « Adresse IP… »")
     except DeviceTimeoutError: print("La clim ne répond pas (Wi-Fi ou réseau local)")
     except Exception as e: print("Erreur :", type(e).__name__, str(e)[:120])

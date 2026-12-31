@@ -15,7 +15,7 @@ Le menu affiche la température ambiante. Vous y réglez :
 - la consigne, de 16 à 30 °C
 - la vitesse de ventilation : Auto, ou de 1 à 5
 
-Après un réglage, l'appli relit l'état de la clim et vous prévient si elle l'a refusé. Elle refait un relevé toutes les cinq minutes.
+Après un réglage, l'appli relit l'état de la clim et vous prévient si elle l'a refusé. Elle refait un relevé quand vous ouvrez le menu, et toutes les cinq minutes.
 
 ## Climatisations compatibles
 
@@ -49,6 +49,8 @@ Pour garder l'appli, glissez `build/Clim.app` dans votre dossier Applications.
 | Message | Solution |
 |---|---|
 | Renseignez l'adresse IP de la clim | Ouvrez « Adresse IP… » dans le menu. |
+| Adresse IP invalide | Corrigez-la dans « Adresse IP… ». |
+| Clim réglée en °F : consigne non gérée | Passez la clim en °C. |
 | La clim ne répond pas | Vérifiez l'adresse IP et le Wi-Fi de la clim, puis faites le test ci-dessous. |
 | uv introuvable | Installez uv dans `~/.local/bin`, `/opt/homebrew/bin` ou `/usr/local/bin`. |
 | Réglage non pris en compte par la clim | Le mode en cours peut bloquer ce réglage. Essayez depuis la télécommande. |

@@ -16,10 +16,12 @@ item.menu = menu
     menu.addItem(row)
     return row
 }
-class Reader: NSObject {
+class Reader: NSObject, NSMenuDelegate {
     // Une seule commande à la fois, dans l'ordre des clics.
     let queue = DispatchQueue(label:"clim")
     @objc func refresh() { run([]) }
+    // La télécommande a pu changer l'état depuis le dernier relevé.
+    func menuWillOpen(_ menu:NSMenu) { refresh() }
     @objc func togglePower() { run(["power", power.state == .on ? "0" : "1"]) }
     @objc func choose(_ choice:NSMenuItem) { run([choice.representedObject as! String, String(choice.tag)]) }
     @objc func askAddress() {
@@ -73,6 +75,7 @@ func execute(_ script:[String]) -> String {
     return result
 }
 let reader = Reader()
+menu.delegate = reader
 func action(_ title:String,_ selector:Selector,_ key:String = "") -> NSMenuItem {
     let row = NSMenuItem(title:title,action:selector,keyEquivalent:key)
     row.target = reader
